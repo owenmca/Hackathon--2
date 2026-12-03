@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Aztec Swap Bazaar — the loudest student marketplace at SDSU." />
+    <title>AZTEC SWAP BAZAAR!!!</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Comic+Neue:wght@400;700&family=Press+Start+2P&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <div id="popup-stack" aria-live="polite"></div>
+    <div class="site-noise"></div>
+    <header class="top-banner">
+      <div class="logo-box" id="logo-box" title="click me for chaos">
+        <span class="logo-spark">✦</span>
+        <span class="logo-main">AZTEC<br /><em>SWAP</em></span>
+        <span class="logo-spark">✦</span>
+      </div>
+      <div class="header-copy">
+        <div class="blink">!!! SAN DIEGO STATE'S #1 UNOFFICIAL MARKETPLACE !!!</div>
+        <h1>BUY IT. BID IT. BARGAIN IT.</h1>
+        <p>Stuff by students, for students, with absolutely no chill.</p>
+      </div>
+      <div class="visitor-counter">VISITORS<br /><strong id="visitor-counter">0000420</strong><br /><small>and counting!!!</small></div>
+    </header>
+
+    <nav class="chaos-nav" aria-label="Main navigation">
+      <button class="nav-button active" data-scroll="marketplace">🏪 MARKETPLACE</button>
+      <button class="nav-button" data-scroll="how-it-works">💥 HOW IT WORKS</button>
+      <button class="nav-button" data-scroll="messages">💬 MESSAGES <span id="message-badge">2</span></button>
+      <button class="nav-button sell-button" id="open-sell">📣 SELL SOMETHING!!!</button>
+      <button class="nav-button calm-button" id="calm-toggle">☢ CALM MODE?</button>
+    </nav>
+
+    <div class="ticker ticker-top"><div>🔥 HOT DEALS 🔥 &nbsp; NO SCALPERS &nbsp; 🧃 FREE SNACK ENERGY &nbsp; BID LIKE YOU MEAN IT &nbsp; 🔥 HOT DEALS 🔥 &nbsp; NO SCALPERS &nbsp; 🧃 FREE SNACK ENERGY &nbsp; BID LIKE YOU MEAN IT</div></div>
+
+    <main>
+      <section class="hero-wrap" id="marketplace">
+        <aside class="side-sticker sticker-yellow rotate-left">BUY / SELL<br />/ REPEAT</aside>
+        <div class="hero-panel">
+          <div class="hero-topline"><span>WELCOME, OWEN M. 👋</span><span id="date-line">FRIDAY? EVERY DAY IS FRIDAY.</span></div>
+          <div class="hero-content">
+            <div>
+              <div class="burst burst-pink">NEW<br />STUFF!</div>
+              <h2>THE<br /><span>STUDENT</span><br />SUPER<br />MARKET</h2>
+              <p>Find your next dorm essential, side hustle, ride, outfit, tutor, ticket, or frankly suspicious appliance.</p>
+              <button class="mega-button" id="surprise-button">GIVE ME A SURPRISE <span>→</span></button>
+            </div>
+            <div class="hero-art" aria-label="A colorful illustration of an Aztec marketplace">🛹<br />📦🪩<br />🧃💿🎒</div>
+          </div>
+          <div class="hero-foot"><span>⚡ NEW LISTINGS DAILY ⚡</span><span>100% STUDENT ENERGY</span><span>0% BORING</span></div>
+        </div>
+        <aside class="side-sticker sticker-blue rotate-right">DEALS<br />DEALS<br />DEALS</aside>
+      </section>
+
+      <section class="market-tools" aria-label="Listing filters">
+        <div class="search-wrap"><span>🔎</span><input id="search-input" type="search" placeholder="search literally anything..." /></div>
+        <select id="category-filter" aria-label="Filter by category">
+          <option value="all">ALL CATEGORIES!!!</option><option>Tech</option><option>Transportation</option><option>Services</option><option>Dorm & Home</option><option>Fun Stuff</option><option>Clothing</option>
+        </select>
+        <select id="sort-filter" aria-label="Sort listings"><option value="newest">NEWEST FIRST</option><option value="popular">MOST BIDS</option><option value="low">LOWEST BID</option><option value="high">HIGHEST BID</option></select>
+      </section>
+
+      <section class="section-heading"><div><span class="tiny-label">SCROLL, SCROLL, SCROLL</span><h2>HOT OFF THE CAMPUS</h2></div><span class="result-count" id="result-count">LOADING THE GOODIES...</span></section>
+      <section class="listing-grid" id="listing-grid" aria-live="polite"></section>
+
+      <section class="how-section" id="how-it-works">
+        <div class="how-title"><span>HOW TO</span><strong>MAKE<br />A DEAL</strong></div>
+        <div class="how-step"><b>01</b><span class="step-icon">🧺</span><h3>POST IT</h3><p>Set a starting bid and a buy-now price. Make it weird.</p></div>
+        <div class="how-step"><b>02</b><span class="step-icon">⚡</span><h3>BID IT</h3><p>Outbid your fellow Aztecs until your palms get sweaty.</p></div>
+        <div class="how-step"><b>03</b><span class="step-icon">🤝</span><h3>MEET UP</h3><p>Message, negotiate, and hand off safely on campus.</p></div>
+      </section>
+
+      <section class="message-teaser" id="messages">
+        <div><span class="tiny-label">INBOX INBOX INBOX</span><h2>NEGOTIATE LIKE A PRO.</h2><p>Message sellers directly to ask questions, arrange meetups, or make a suspiciously reasonable offer.</p></div>
+        <button class="mega-button purple" id="open-messages">OPEN MY MESSAGES <span>→</span></button>
+      </section>
+    </main>
+
+    <footer><div class="footer-logo">AZTEC SWAP BAZAAR™</div><div>MADE WITH TOO MUCH CSS IN SAN DIEGO</div><div>⚠ NOT AFFILIATED WITH SDSU ⚠</div></footer>
+
+    <dialog id="listing-dialog" class="modal"><form method="dialog" class="modal-card" id="listing-form"><button class="modal-close" value="cancel" aria-label="Close">×</button><div class="modal-kicker">LIST IT. FLIP IT. PROFIT???</div><h2>POST YOUR THING</h2><p class="modal-note">All fields marked * are extremely important (probably).</p><label>Title *<input name="title" maxlength="80" required placeholder="e.g. Wildly comfy beanbag" /></label><label>Description *<textarea name="description" maxlength="300" required placeholder="Tell the campus your story..."></textarea></label><div class="form-row"><label>Category *<select name="category" required><option value="Tech">Tech</option><option value="Transportation">Transportation</option><option value="Services">Services</option><option value="Dorm & Home">Dorm & Home</option><option value="Fun Stuff">Fun Stuff</option><option value="Clothing">Clothing</option></select></label><label>Emoji<input name="emoji" maxlength="4" value="📦" /></label></div><label>Meetup spot *<input name="location" maxlength="80" required placeholder="Student Union" /></label><div class="form-row"><label>Starting bid *<input name="startingBid" type="number" min="0" step="0.01" required placeholder="10" /></label><label>Buy now price *<input name="buyNow" type="number" min="0.01" step="0.01" required placeholder="25" /></label></div><button class="submit-button" type="submit">LAUNCH THIS LISTING 🚀</button></form></dialog>
+
+    <dialog id="bid-dialog" class="modal"><form method="dialog" class="modal-card" id="bid-form"><button class="modal-close" value="cancel" aria-label="Close">×</button><div class="modal-kicker">MONEY TALKS</div><h2>PLACE YOUR BID</h2><p id="bid-item-name"></p><input type="hidden" name="listingId" /><label>Your bid in USD<input name="amount" type="number" step="0.01" required /></label><button class="submit-button hot" type="submit">LOCK IT IN 💸</button></form></dialog>
+
+    <dialog id="message-dialog" class="modal"><form method="dialog" class="modal-card message-card" id="message-form"><button class="modal-close" value="cancel" aria-label="Close">×</button><div class="modal-kicker">DIRECT LINE TO CAMPUS</div><h2 id="message-title">MESSAGES</h2><div class="chat-window" id="chat-window"></div><input type="hidden" name="to" /><input type="hidden" name="toName" /><input type="hidden" name="listingId" /><div class="chat-compose"><input name="text" required maxlength="500" placeholder="type your negotiation here..." /><button type="submit">SEND!!!</button></div></form></dialog>
+
+    <div id="toast" class="toast" role="status"></div>
+    <script src="/app.js" type="module"></script>
+  </body>
+</html>

@@ -1,0 +1,13 @@
+{
+  "name": "aztec-swap-bazaar",
+  "version": "1.0.0",
+  "description": "A loud, full-stack SDSU student marketplace demo.",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
